@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 程序运行产物
+crash.log
+
+# 视频文件与拆分/合并产物（不入库）
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.flv
+*.ts
+*.webm
+*.m4v
+*.mpg
+*.mpeg
+*.wmv
+*_片段/
+*_segments/
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,5 @@
+# 拖拽功能需要（没有也能运行，只是不能拖拽，需用按钮选择）
+tkinterdnd2>=0.4.0
+
+# 另需系统已安装 ffmpeg / ffprobe 并加入 PATH（非 pip 依赖）：
+#   https://ffmpeg.org/download.html
